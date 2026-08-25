@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>MovieHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="logo">
+            🎬 MovieHub
+        </div>
+
+        <nav class="nav">
+            <a href="#">Фильмы</a>
+            <a href="#">Сериалы</a>
+            <a href="#">Жанры</a>
+        </nav>
+
+        <input
+            type="text"
+            id="search-input"
+            placeholder="Поиск фильма..."
+        >
+
+    </header>
+
+
+    <h1>MovieHub</h1>
+
+    <p>Фильмы и сериалы, которые стоит посмотреть.</p>
+
+    <h2>Популярные фильмы</h2>
+
+
+    <div class="movies">
+
+        <!-- JavaScript создаст фильмы здесь -->
+
+    </div>
+
+    <div class="modal" id="movie-modal">
+
+    <div class="modal-content">
+
+        <button class="close-button" id="close-modal">
+            ✕
+        </button>
+
+        <img id="modal-image" src="" alt="">
+
+        <h2 id="modal-title"></h2>
+
+        <p id="modal-info"></p>
+
+        <p id="modal-rating"></p>
+
+        <p id="modal-description"></p>
+
+    </div>
+
+</div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
